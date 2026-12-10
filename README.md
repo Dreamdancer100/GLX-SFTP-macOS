@@ -92,6 +92,93 @@ You can try GLX SFTP for 14 days with all features free of charge. After that yo
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+### 🔌 Protocols
+
+| Protocol | Default port | Note |
+|---|---|---|
+| SFTP | 22 | Files and SSH terminal in the same tab |
+| SSH terminal | 22 | Colour terminal, copy by selecting |
+| FTP | 21 | for web space without SSH, no terminal |
+| FTPS explicit | 21 | encrypted |
+| FTPS implicit | 990 | encrypted |
+
+- Log in with a **password** or a **key file**: PuTTY keys (.ppk) and OpenSSH keys (id_rsa, id_ed25519 and others), also with passphrase
+- The server **fingerprint** is shown and remembered on the first connection. If it changes later, GLX SFTP does not connect. With FTPS the same applies to self-signed certificates
+- Start folder per connection, e.g. the web folder of your domain
+- **Quick connect** for servers you only need once
+
+### 🪟 Two panes side by side
+
+- Left and right each **Mac, server or terminal**, with a swap button
+- Ready views: server and terminal, Mac and server, Mac and terminal or just one pane
+- Divider movable with the mouse
+- Every connection in its own tab
+
+### 📂 Files
+
+- **Drag** files between Mac and server, also straight from Finder
+- **Copy, cut, paste** on the server and on the Mac (⌘C, ⌘X, ⌘V), pasting into the other pane uploads or downloads
+- Dragging onto a folder moves, hold ⌥ to copy. If the name exists, the copy is called "Name (Kopie)", nothing is overwritten
+- Uploads go to a temporary name first, so there is never a half file on the server. For existing files: overwrite or skip
+- Rename, **change permissions**, copy path, delete, show or hide hidden files
+- Deleting on the Mac moves files to the Trash
+- **Edit files directly:** a double-click opens the file in the matching app, after saving GLX SFTP asks whether to upload the change
+- Bar with every transfer: progress, speed, remaining time, cancel
+
+### 💻 Terminal
+
+- Selecting text copies it at once, right-click pastes
+- **12 terminal designs:** GLX Neon, Classic, Solarized Dark, Solarized Light, Monokai, Dracula, Nord, Gruvbox, One Dark, Matrix, Amber, Paper
+- Font, font size, line spacing and cursor shape adjustable
+- Every favourite can get its own terminal design, e.g. red for the live server and green for the test server
+- An uncoloured prompt (e.g. `root@server:~#` on Ubuntu) is coloured in the chosen design, can be switched off
+- Terminal button changes the terminal to the folder currently shown
+
+### ⭐ Favourites and icons
+
+- Favourites in **folders with any number of sub-folders**, sort by dragging, search across name, server, user and notes
+- Right-click: connect, edit, choose icon, duplicate, delete, for folders "Connect all inside"
+- Save favourites and load them on another computer (without passwords)
+- **More than 300 bundled icons** in categories (computers, systems, internet, company, security, tools, folders, colours, menu icons)
+- Own icon libraries with PNG, SVG, ICO, JPG, GIF, WEBP or BMP, import whole folders at once
+- Own icons for the toolbar buttons as well
+
+### 🔄 Servers from other programs
+
+| Import from | Save for |
+|---|---|
+| FileZilla (sitemanager.xml) | FileZilla |
+| Cyberduck (.duck) | Cyberduck (folder with .duck files) |
+| OpenSSH (config) | OpenSSH (for Terminal, VS Code and others) |
+| PuTTY and KiTTY (.reg) | PuTTY and KiTTY |
+| MobaXterm (.ini, .mxtsessions) | MobaXterm |
+| WinSCP (.reg, .ini) | WinSCP |
+| GLX SFTP backup | GLX SFTP on another PC or Mac |
+
+Folder structures are kept, duplicate servers are skipped. Saved passwords from FileZilla and WinSCP can be taken over, passwords are never included when saving for other programs.
+
+### ⌨️ Mac keys
+
+⌘N new connection, ⌘K quick connect, ⌘W disconnect, ⌘C and ⌘V in the terminal, ⌘⌫ delete. Quitting always asks first. GLX SFTP runs only once, a second start brings the open window to the front.
+
+### ⚙️ Settings
+
+- **12 designs:** GLX Neon, Dark, Light, Black, Ocean, Forest, Sunset, Ruby, Sand, Lavender, Silver shell, High contrast
+- **Languages:** German and English
+- Download folder, double-click behaviour (edit or just download), menu icons, terminal
+- Help in the app with 12 topics
+- Updates from glx-tools.de, digitally signed and checked before starting
+
+### 🔗 Works together with
+
+- **GLX SFTP for Windows**: same features, the backup can be exchanged between PC and Mac
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - macOS 12 or newer

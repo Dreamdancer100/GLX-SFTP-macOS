@@ -92,6 +92,93 @@ Du kannst GLX SFTP 14 Tage lang mit allen Funktionen kostenlos ausprobieren. Dan
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+### 🔌 Protokolle
+
+| Protokoll | Standard-Port | Besonderheit |
+|---|---|---|
+| SFTP | 22 | Dateien und SSH-Terminal im selben Reiter |
+| SSH-Terminal | 22 | Terminal mit Farben, Kopieren per Markieren |
+| FTP | 21 | für Webspace ohne SSH, ohne Terminal |
+| FTPS explizit | 21 | verschlüsselt |
+| FTPS implizit | 990 | verschlüsselt |
+
+- Anmelden mit **Passwort** oder **Schlüsseldatei**: PuTTY-Schlüssel (.ppk) und OpenSSH-Schlüssel (id_rsa, id_ed25519 und andere), auch mit Passphrase
+- **Fingerabdruck** des Servers wird beim ersten Verbinden gezeigt und gemerkt. Ändert er sich später, wird nicht verbunden. Bei FTPS gilt das genauso für selbst ausgestellte Zertifikate
+- Startordner je Verbindung, z. B. das Webverzeichnis deiner Domain
+- **Schnell verbinden** für Server, die du nur einmal brauchst
+
+### 🪟 Zwei Fenster nebeneinander
+
+- Links und rechts jeweils **Mac, Server oder Terminal**, mit Tauschen-Knopf
+- Fertige Ansichten: Server und Terminal, Mac und Server, Mac und Terminal oder nur ein Fenster
+- Trennstrich mit der Maus verschiebbar
+- Jede Verbindung als eigener Reiter
+
+### 📂 Dateien
+
+- Dateien zwischen Mac und Server **hinüberziehen**, auch direkt aus dem Finder
+- **Kopieren, Ausschneiden, Einfügen** auf dem Server und auf dem Mac (⌘C, ⌘X, ⌘V), Einfügen im anderen Fenster lädt hoch oder herunter
+- Ziehen auf einen Ordner verschiebt, mit gedrückter ⌥-Taste wird kopiert. Gibt es den Namen schon, heißt die Kopie "Name (Kopie)", überschrieben wird nichts
+- Hochladen erst unter einem Zwischennamen, so liegt nie eine halbe Datei auf dem Server. Bei vorhandenen Dateien: Überschreiben oder Überspringen
+- Umbenennen, **Rechte ändern**, Pfad kopieren, Löschen, versteckte Dateien ein- und ausblenden
+- Löschen auf dem Mac legt Dateien in den Papierkorb
+- **Dateien direkt bearbeiten:** Doppelklick öffnet die Datei im passenden Programm, nach dem Speichern fragt GLX SFTP, ob die Änderung hochgeladen werden soll
+- Leiste mit jeder Übertragung: Fortschritt, Tempo, Restzeit, Abbrechen
+
+### 💻 Terminal
+
+- Text markieren kopiert sofort, Rechtsklick fügt ein
+- **12 Terminal-Designs:** GLX Neon, Klassisch, Solarized Dunkel, Solarized Hell, Monokai, Dracula, Nord, Gruvbox, One Dark, Matrix, Bernstein, Papier
+- Schrift, Schriftgröße, Zeilenabstand und Form des Cursors einstellbar
+- Jeder Favorit kann sein eigenes Terminal-Design bekommen, z. B. Rot für den Live-Server und Grün für den Testserver
+- Ungefärbte Eingabezeile (z. B. `root@server:~#` unter Ubuntu) wird im gewählten Design eingefärbt, abschaltbar
+- Terminal-Knopf wechselt im Terminal in den gerade angezeigten Ordner
+
+### ⭐ Favoriten und Symbole
+
+- Favoriten in **Ordnern mit beliebig vielen Unterordnern**, sortieren per Ziehen, Suche über Name, Server, Benutzer und Notizen
+- Rechtsklick: Verbinden, Bearbeiten, Symbol wählen, Duplizieren, Löschen, bei Ordnern "Alle darin verbinden"
+- Favoriten sichern und auf einem anderen Rechner laden (ohne Passwörter)
+- **Über 300 mitgelieferte Symbole** in Kategorien (Computer, Systeme, Internet, Firma, Sicherheit, Werkzeuge, Ordner, Farben, Menü-Symbole)
+- Eigene Symbol-Bibliotheken mit PNG, SVG, ICO, JPG, GIF, WEBP oder BMP, ganze Ordner auf einmal übernehmen
+- Eigene Symbole auch für die Knöpfe der Werkzeugleiste
+
+### 🔄 Server aus anderen Programmen
+
+| Holen aus | Speichern für |
+|---|---|
+| FileZilla (sitemanager.xml) | FileZilla |
+| Cyberduck (.duck) | Cyberduck (Ordner mit .duck-Dateien) |
+| OpenSSH (config) | OpenSSH (für Terminal, VS Code und andere) |
+| PuTTY und KiTTY (.reg) | PuTTY und KiTTY |
+| MobaXterm (.ini, .mxtsessions) | MobaXterm |
+| WinSCP (.reg, .ini) | WinSCP |
+| GLX-SFTP-Sicherung | GLX SFTP auf einem anderen PC oder Mac |
+
+Ordnerstrukturen bleiben erhalten, doppelte Server werden übersprungen. Gespeicherte Passwörter aus FileZilla und WinSCP können mit übernommen werden, beim Weitergeben werden Passwörter nie mitgegeben.
+
+### ⌨️ Mac-Tasten
+
+⌘N neue Verbindung, ⌘K schnell verbinden, ⌘W trennen, ⌘C und ⌘V im Terminal, ⌘⌫ löschen. Beenden fragt immer nach. GLX SFTP läuft nur einmal, ein zweiter Start holt das offene Fenster nach vorne.
+
+### ⚙️ Einstellungen
+
+- **12 Designs:** GLX Neon, Dunkel, Hell, Schwarz, Ozean, Wald, Abendrot, Rubin, Sand, Lavendel, Silbermuschel, Hoher Kontrast
+- **Sprachen:** Deutsch und Englisch
+- Download-Ordner, Verhalten beim Doppelklick (bearbeiten oder nur herunterladen), Menü-Symbole, Terminal
+- Hilfe im Programm mit 12 Themen
+- Updates von glx-tools.de, digital unterschrieben und vor dem Start geprüft
+
+### 🔗 Passt zusammen mit
+
+- **GLX SFTP für Windows**: gleicher Funktionsumfang, die Sicherung lässt sich zwischen PC und Mac austauschen
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - macOS 12 oder neuer
