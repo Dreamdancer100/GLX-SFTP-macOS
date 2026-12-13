@@ -21,6 +21,12 @@
 
 ---
 
+## 📸 Bildschirmfotos
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Links die Favoriten, Doppelklick verbindet; jede Verbindung öffnet Dateien und Terminal in einem Reiter" title="Links die Favoriten, Doppelklick verbindet; jede Verbindung öffnet Dateien und Terminal in einem Reiter"></a>
+</p>
+
 ## 📖 Über GLX SFTP macOS
 
 ### Dein Server-Werkzeug für jeden Tag
