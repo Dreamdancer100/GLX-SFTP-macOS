@@ -25,6 +25,7 @@
 
 <p align="center">
 <a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Links die Favoriten, Doppelklick verbindet; jede Verbindung öffnet Dateien und Terminal in einem Reiter" title="Links die Favoriten, Doppelklick verbindet; jede Verbindung öffnet Dateien und Terminal in einem Reiter"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Dateien auf dem Server und Terminal nebeneinander in einem Reiter" title="Dateien auf dem Server und Terminal nebeneinander in einem Reiter"></a>
 </p>
 
 ## 📖 Über GLX SFTP macOS
